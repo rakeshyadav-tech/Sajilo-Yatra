@@ -1,15 +1,29 @@
-# Database dumps and logs
-cloud_db_seed.sql
-*.sql
-*.log
-*.db
-
 # Environment variables
 .env
-backend/.env
+.env.*
+**/.env
+**/.env.*
+
+# Allow example environment files
+!.env.example
+!**/.env.example
+
+# Database dumps and files
+*.sql
+*.db
+*.log
 
 # Python
 __pycache__/
 *.pyc
 .venv/
 env/
+
+# Flutter / Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+build/
+
+# IDE
+.idea/
